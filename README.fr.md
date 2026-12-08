@@ -1,19 +1,17 @@
 <div align="center">
 
-# Yann Wanel MADIBA ENYOUMA
-
-### Spécialiste SIG et Télédétection · Cartographe · Gestionnaire de données géospatiales
-
-*Transformer l'imagerie satellitaire et les données spatiales en cartes qui éclairent la décision en Afrique centrale.*
-
-[![Localisation](https://img.shields.io/badge/Basé%20à-Yaoundé%2C%20Cameroun-1F3864?style=flat-square)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yann%20MADIBA-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yann-madiba-60b22123b/)
-[![Email](https://img.shields.io/badge/Email-madibayann%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:madibayann@gmail.com)
-[![Ouvert à](https://img.shields.io/badge/Ouvert%20à-Missions%20internationales%20%26%20à%20distance-2E7D32?style=flat-square)](#)
+<h1>Yann Wanel MADIBA ENYOUMA</h1>
+<h3>Spécialiste SIG et Télédétection · Cartographe · Gestionnaire de données géospatiales</h3>
+<p><i>Transformer l'imagerie satellitaire et les données spatiales en cartes qui éclairent la décision en Afrique centrale.</i></p>
+<p>
+  <a href="#"><img src="https://img.shields.io/badge/Basé%20à-Yaoundé%2C%20Cameroun-1F3864?style=flat-square" alt="Localisation"></a>
+  <a href="https://www.linkedin.com/in/yann-madiba-60b22123b/"><img src="https://img.shields.io/badge/LinkedIn-Yann%20MADIBA-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:madibayann@gmail.com"><img src="https://img.shields.io/badge/Email-madibayann%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Ouvert%20à-Missions%20internationales%20%26%20à%20distance-2E7D32?style=flat-square" alt="Ouvert à"></a>
+</p>
+</div>
 
 [English](README.md) · **Français**
-
-</div>
 
 ---
 
@@ -32,10 +30,10 @@ Je conçois des bases de données spatiales, je traite l'imagerie **Landsat et S
 
 <details>
 <summary><b>Expériences précédentes</b></summary>
-
-- **Consultant SIG – Géomaticable** (nov. 2024 – mai 2025) : plans carroyés et cartes réglementaires des aéroports de Bafoussam, Ngaoundéré et Maroua ; cartes des repères de visibilité diurne et nocturne pour la sécurité aéroportuaire.
-- **Topographe stagiaire – MAGZI S.A.** (oct. 2021 – janv. 2022) : implantation des limites de parcelles industrielles ; plans cadastraux, de lotissement et de masse.
-
+<ul>
+  <li><b>Consultant SIG – Géomaticable</b> (nov. 2024 – mai 2025) : plans carroyés et cartes réglementaires des aéroports de Bafoussam, Ngaoundéré et Maroua ; cartes des repères de visibilité diurne et nocturne pour la sécurité aéroportuaire.</li>
+  <li><b>Topographe stagiaire – MAGZI S.A.</b> (oct. 2021 – janv. 2022) : implantation des limites de parcelles industrielles ; plans cadastraux, de lotissement et de masse.</li>
+</ul>
 </details>
 
 ## 🛠️ Boîte à outils
@@ -100,8 +98,4 @@ Vous cherchez un spécialiste SIG ou télédétection pour un projet en Afrique 
 
 📧 **[madibayann@gmail.com](mailto:madibayann@gmail.com)** · 💼 **[LinkedIn](https://www.linkedin.com/in/yann-madiba-60b22123b/)** · 🗺️ **[Cartothèque du CED](https://cedcameroun.org/cartotheque)** · 🌐 **[GÉOSTRATÉGIES](https://www.geostrategies.net)**
 
-<div align="center">
-
-*Cartographier le territoire pour mieux le protéger.*
-
-</div>
+<p align="center"><i>Cartographier le territoire pour mieux le protéger.</i></p>

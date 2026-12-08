@@ -1,19 +1,17 @@
 <div align="center">
 
-# Yann Wanel MADIBA ENYOUMA
-
-### GIS & Remote Sensing Specialist · Cartographer · Geospatial Data Manager
-
-*Turning satellite imagery and spatial data into maps that drive decisions in Central Africa.*
-
-[![Location](https://img.shields.io/badge/Based%20in-Yaoundé%2C%20Cameroon-1F3864?style=flat-square)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yann%20MADIBA-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yann-madiba-60b22123b/)
-[![Email](https://img.shields.io/badge/Email-madibayann%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:madibayann@gmail.com)
-[![Open to](https://img.shields.io/badge/Open%20to-International%20%26%20Remote%20roles-2E7D32?style=flat-square)](#)
+<h1>Yann Wanel MADIBA ENYOUMA</h1>
+<h3>GIS &amp; Remote Sensing Specialist · Cartographer · Geospatial Data Manager</h3>
+<p><i>Turning satellite imagery and spatial data into maps that drive decisions in Central Africa.</i></p>
+<p>
+  <a href="#"><img src="https://img.shields.io/badge/Based%20in-Yaoundé%2C%20Cameroon-1F3864?style=flat-square" alt="Location"></a>
+  <a href="https://www.linkedin.com/in/yann-madiba-60b22123b/"><img src="https://img.shields.io/badge/LinkedIn-Yann%20MADIBA-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:madibayann@gmail.com"><img src="https://img.shields.io/badge/Email-madibayann%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Open%20to-International%20%26%20Remote%20roles-2E7D32?style=flat-square" alt="Open to"></a>
+</p>
+</div>
 
 **English** · [Français](README.fr.md)
-
-</div>
 
 ---
 
@@ -32,10 +30,10 @@ I design spatial databases, process **Landsat and Sentinel-1/2** imagery, and pr
 
 <details>
 <summary><b>Earlier experience</b></summary>
-
-- **GIS Consultant – Géomaticable** (Nov 2024 – May 2025): gridded plans and regulatory maps for Bafoussam, Ngaoundéré and Maroua airports; daytime and night-time visibility marker maps for airport safety.
-- **Surveying Intern – MAGZI S.A.** (Oct 2021 – Jan 2022): boundary stake-out of industrial plots; cadastral, subdivision and site plans.
-
+<ul>
+  <li><b>GIS Consultant – Géomaticable</b> (Nov 2024 – May 2025): gridded plans and regulatory maps for Bafoussam, Ngaoundéré and Maroua airports; daytime and night-time visibility marker maps for airport safety.</li>
+  <li><b>Surveying Intern – MAGZI S.A.</b> (Oct 2021 – Jan 2022): boundary stake-out of industrial plots; cadastral, subdivision and site plans.</li>
+</ul>
 </details>
 
 ## 🛠️ Toolbox
@@ -100,8 +98,4 @@ Looking for a GIS or remote sensing specialist for a project in Africa or anywhe
 
 📧 **[madibayann@gmail.com](mailto:madibayann@gmail.com)** · 💼 **[LinkedIn](https://www.linkedin.com/in/yann-madiba-60b22123b/)** · 🗺️ **[CED map library](https://cedcameroun.org/cartotheque)** · 🌐 **[GÉOSTRATÉGIES](https://www.geostrategies.net)**
 
-<div align="center">
-
-*Mapping the land to protect it.*
-
-</div>
+<p align="center"><i>Mapping the land to protect it.</i></p>
