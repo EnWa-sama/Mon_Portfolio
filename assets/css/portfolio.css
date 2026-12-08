@@ -1,0 +1,228 @@
+/* ─────────────────────────────────────────────────────────────
+   Portfolio Yann MADIBA — thème « Courbes de niveau »
+   navy #002673 · jade #66CDAB · mercure #E5E5E5
+   ───────────────────────────────────────────────────────────── */
+
+:root {
+  --navy: #002673;
+  --navy-deep: #001A4F;
+  --jade: #66CDAB;
+  --jade-dark: #2E9C7A;
+  --mercury: #E5E5E5;
+  --ink: #1C2333;
+  --muted: #5A6478;
+  --white: #FFFFFF;
+  --serif: "Book Antiqua", "Palatino Linotype", Palatino, "URW Palladio L", "TeX Gyre Pagella", Georgia, serif;
+  --radius: 10px;
+  --width: 960px;
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 17px; scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--serif);
+  line-height: 1.65;
+  color: var(--ink);
+  background-color: var(--mercury);
+  background-image: url("../img/contours-page.svg");
+  background-size: 900px auto;
+  background-attachment: fixed;
+}
+
+a { color: var(--navy); text-decoration-color: var(--jade); text-underline-offset: 3px; }
+a:hover { color: var(--jade-dark); }
+
+/* ── En-tête ─────────────────────────────────────────────── */
+.hero {
+  background-color: var(--navy);
+  background-image:
+    linear-gradient(160deg, rgba(0, 38, 115, 0.15), rgba(0, 26, 79, 0.85)),
+    url("../img/contours-hero.svg");
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  padding: 4rem 1.5rem 4.5rem;
+  border-bottom: 4px solid var(--jade);
+}
+.hero__inner {
+  max-width: var(--width);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+.hero__photo {
+  flex: 0 0 auto;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid var(--jade);
+  box-shadow: 0 0 0 8px rgba(102, 205, 171, 0.18), 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+.hero__name {
+  margin: 0;
+  font-size: 2.5rem;
+  line-height: 1.15;
+  font-weight: normal;
+  letter-spacing: 0.5px;
+}
+.hero__name span { font-weight: bold; }
+.hero__role {
+  margin: 0.4rem 0 0.8rem;
+  color: var(--jade);
+  font-size: 1.25rem;
+  font-variant: small-caps;
+  letter-spacing: 1.5px;
+}
+.hero__tagline { margin: 0; font-style: italic; font-size: 1.1rem; color: var(--mercury); }
+.hero__location { margin: 0.4rem 0 1.4rem; font-size: 0.9rem; color: rgba(229, 229, 229, 0.75); }
+
+.hero__links { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.btn {
+  display: inline-block;
+  padding: 0.45rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid rgba(229, 229, 229, 0.55);
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.92rem;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.btn:hover { background: var(--mercury); color: var(--navy); border-color: var(--mercury); }
+.btn--jade { background: var(--jade); border-color: var(--jade); color: var(--navy-deep); font-weight: bold; }
+.btn--jade:hover { background: var(--white); border-color: var(--white); }
+.btn--ghost { border-style: dashed; }
+
+/* ── Contenu ─────────────────────────────────────────────── */
+.content {
+  max-width: var(--width);
+  margin: -2rem auto 3rem;
+  padding: 2.5rem 3rem 3rem;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 40px rgba(0, 38, 115, 0.12);
+  position: relative;
+}
+
+/* L'en-tête du README (badges) fait doublon avec celui du site : on le masque ici.
+   Il reste visible sur github.com. */
+.content > div[align="center"]:first-child,
+.content > div[align="center"]:first-child + p,
+.content > div[align="center"]:first-child + p + hr { display: none; }
+
+.content h1, .content h2, .content h3 { color: var(--navy); line-height: 1.3; }
+.content h2 {
+  margin-top: 2.6rem;
+  padding-bottom: 0.35rem;
+  font-size: 1.55rem;
+  border-bottom: 2px solid var(--mercury);
+  position: relative;
+}
+.content h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 70px;
+  height: 2px;
+  background: var(--jade);
+}
+.content h2:first-of-type { margin-top: 0.5rem; }
+.content h3 { font-size: 1.2rem; margin-top: 2rem; }
+
+.content strong, .content b { color: var(--navy-deep); }
+
+hr { border: 0; border-top: 1px solid var(--mercury); margin: 2rem 0; }
+
+/* Tableaux */
+.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.2rem 0;
+  font-size: 0.95rem;
+}
+.content th {
+  background: var(--navy);
+  color: var(--white);
+  text-align: left;
+  font-weight: normal;
+  font-variant: small-caps;
+  letter-spacing: 0.8px;
+  padding: 0.6rem 0.8rem;
+}
+.content td { padding: 0.65rem 0.8rem; border-bottom: 1px solid var(--mercury); vertical-align: top; }
+.content tbody tr:nth-child(even) td { background: #F6F7F9; }
+.content td img { vertical-align: middle; margin: 2px 0; }
+
+/* Galerie de cartes */
+.content p > img,
+.content td > img {
+  max-width: 100%;
+  height: auto;
+}
+.content p[align="center"] img,
+.content table td[width="50%"] img {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius);
+  border: 1px solid var(--mercury);
+  box-shadow: 0 6px 20px rgba(0, 38, 115, 0.12);
+}
+.content table:has(td[width="50%"]) td { border: 0; background: none !important; padding: 0.4rem; }
+
+/* Bloc « expériences précédentes » */
+details {
+  margin: 1rem 0;
+  padding: 0.8rem 1.1rem;
+  border-left: 3px solid var(--jade);
+  background: #F6F7F9;
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+summary { cursor: pointer; color: var(--navy); }
+
+.content ul { padding-left: 1.3rem; }
+.content li::marker { color: var(--jade-dark); }
+
+em, i { color: var(--muted); }
+.hero em, .hero i { color: inherit; }
+
+/* ── Pied de page ────────────────────────────────────────── */
+.footer {
+  background-color: var(--navy-deep);
+  background-image: url("../img/contours-hero.svg");
+  background-size: cover;
+  background-position: bottom;
+  color: var(--mercury);
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  border-top: 4px solid var(--jade);
+}
+.footer__motto { margin: 0 0 0.4rem; font-size: 1.15rem; font-style: italic; color: var(--jade); }
+.footer__meta { margin: 0; font-size: 0.85rem; }
+.footer a { color: var(--mercury); }
+.footer a:hover { color: var(--jade); }
+
+/* ── Mobile ──────────────────────────────────────────────── */
+@media (max-width: 720px) {
+  html { font-size: 16px; }
+  .hero { padding: 2.5rem 1.2rem 3.5rem; }
+  .hero__inner { flex-direction: column; text-align: center; gap: 1.3rem; }
+  .hero__photo { width: 160px; height: 160px; }
+  .hero__name { font-size: 1.9rem; }
+  .hero__links { justify-content: center; }
+  .content { margin: -1.5rem 0.75rem 2rem; padding: 1.6rem 1.2rem 2rem; }
+  .content table { display: block; overflow-x: auto; }
+}
+
+@media print {
+  body { background: none; }
+  .hero, .footer { background: var(--navy) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .content { box-shadow: none; margin-top: 0; }
+}
+
+/* La devise de fin du README est déjà dans le pied de page du site */
+.content > p[align="center"]:last-child { display: none; }

@@ -1,0 +1,70 @@
+# ─────────────────────────────────────────────────────────────
+#  Portfolio de Yann Wanel MADIBA ENYOUMA — GitHub Pages
+#  Thème « Courbes de niveau » : navy #002673 · jade #66CDAB · mercure #E5E5E5
+# ─────────────────────────────────────────────────────────────
+
+# Identité du site
+title: "Yann Wanel MADIBA ENYOUMA"
+description: "GIS & Remote Sensing Specialist · Cartographer · Geospatial Data Manager — Yaoundé, Cameroon"
+author: "Yann Wanel MADIBA ENYOUMA"
+lang: en
+
+# Adresse du site : doit correspondre EXACTEMENT au nom du dépôt
+# (dépôt « Mon_Portfolio » → https://<votre-compte>.github.io/Mon_Portfolio/)
+baseurl: "/Mon_Portfolio"
+
+# Image affichée quand le lien est partagé (LinkedIn, WhatsApp…)
+logo: /assets/img/yann-madiba.jpg
+image: /assets/img/yann-madiba.jpg
+
+# Contenus de l'en-tête du site, en anglais et en français
+portfolio:
+  photo: /assets/img/yann-madiba.jpg
+  en:
+    role: "GIS & Remote Sensing Specialist"
+    tagline: "Turning satellite imagery and spatial data into maps that drive decisions in Central Africa."
+    location: "Yaoundé, Cameroon · Open to international & remote roles"
+    maps: "Map library"
+    switch: "Français"
+    footer: "Mapping the land to protect it."
+  fr:
+    role: "Spécialiste SIG et Télédétection"
+    tagline: "Transformer l'imagerie satellitaire et les données spatiales en cartes qui éclairent la décision en Afrique centrale."
+    location: "Yaoundé, Cameroun · Ouvert aux missions internationales et à distance"
+    maps: "Cartothèque"
+    switch: "English"
+    footer: "Cartographier le territoire pour mieux le protéger."
+  links:
+    linkedin: "https://www.linkedin.com/in/yann-madiba-60b22123b/"
+    email: "madibayann@gmail.com"
+    cartotheque: "https://cedcameroun.org/cartotheque"
+
+# Mise en page appliquée à toutes les pages (README.md et README.fr.md)
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+  - scope:
+      path: "README.fr.md"
+    values:
+      lang: fr
+
+# Moteur Markdown et extensions (toutes prises en charge par GitHub Pages)
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-seo-tag
+  - jekyll-relative-links
+  - jekyll-readme-index
+relative_links:
+  enabled: true
+  collections: false
+
+# Fichiers à ne pas publier
+exclude:
+  - "*.zip"
+  - Gemfile
+  - Gemfile.lock

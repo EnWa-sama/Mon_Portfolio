@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+{%- assign L = page.lang | default: site.lang | default: "en" -%}
+{%- if L == "fr" -%}{%- assign t = site.portfolio.fr -%}{%- assign other = "/" -%}
+{%- else -%}{%- assign t = site.portfolio.en -%}{%- assign other = "/README.fr.html" -%}{%- endif -%}
+{%- assign links = site.portfolio.links -%}
+<html lang="{{ L }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#002673">
+  {% seo %}
+  <link rel="icon" href="{{ site.portfolio.photo | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__inner">
+      <img class="hero__photo" src="{{ site.portfolio.photo | relative_url }}" alt="{{ site.author }}" width="220" height="220">
+      <div class="hero__text">
+        <h1 class="hero__name">Yann Wanel <span>MADIBA ENYOUMA</span></h1>
+        <p class="hero__role">{{ t.role }}</p>
+        <p class="hero__tagline">{{ t.tagline }}</p>
+        <p class="hero__location">{{ t.location }}</p>
+        <nav class="hero__links">
+          <a class="btn btn--jade" href="{{ links.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="mailto:{{ links.email }}">{{ links.email }}</a>
+          <a class="btn" href="{{ links.cartotheque }}" target="_blank" rel="noopener">{{ t.maps }} CED</a>
+          <a class="btn btn--ghost" href="{{ other | relative_url }}" hreflang="{% if L == 'fr' %}en{% else %}fr{% endif %}">{{ t.switch }}</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="content">
+    {{ content }}
+  </main>
+
+  <footer class="footer">
+    <p class="footer__motto">{{ t.footer }}</p>
+    <p class="footer__meta">© {{ site.time | date: "%Y" }} {{ site.author }} ·
+      <a href="{{ links.linkedin }}" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="mailto:{{ links.email }}">{{ links.email }}</a></p>
+  </footer>
+</body>
+</html>
