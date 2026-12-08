@@ -7,6 +7,7 @@
 *Turning satellite imagery and spatial data into maps that drive decisions in Central Africa.*
 
 [![Location](https://img.shields.io/badge/Based%20in-Yaoundé%2C%20Cameroon-1F3864?style=flat-square)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yann%20MADIBA-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yann-madiba-60b22123b/)
 [![Email](https://img.shields.io/badge/Email-madibayann%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:madibayann@gmail.com)
 [![Open to](https://img.shields.io/badge/Open%20to-International%20%26%20Remote%20roles-2E7D32?style=flat-square)](#)
 
@@ -97,8 +98,7 @@ Environmental conservation · Humanitarian action · Land-use planning · Geospa
 
 Looking for a GIS or remote sensing specialist for a project in Africa or anywhere else? I'm open to **international, remote and consulting opportunities**.
 
-📧 **[madibayann@gmail.com](mailto:madibayann@gmail.com)** · 🗺️ **[CED map library](https://cedcameroun.org/cartotheque)** · 🌐 **[GÉOSTRATÉGIES](https://www.geostrategies.net)**
-<!-- Add your LinkedIn link here, e.g.: · 💼 **[LinkedIn](https://www.linkedin.com/in/your-profile)** -->
+📧 **[madibayann@gmail.com](mailto:madibayann@gmail.com)** · 💼 **[LinkedIn](https://www.linkedin.com/in/yann-madiba-60b22123b/)** · 🗺️ **[CED map library](https://cedcameroun.org/cartotheque)** · 🌐 **[GÉOSTRATÉGIES](https://www.geostrategies.net)**
 
 <div align="center">
 

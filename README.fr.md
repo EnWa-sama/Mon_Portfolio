@@ -7,6 +7,7 @@
 *Transformer l'imagerie satellitaire et les données spatiales en cartes qui éclairent la décision en Afrique centrale.*
 
 [![Localisation](https://img.shields.io/badge/Basé%20à-Yaoundé%2C%20Cameroun-1F3864?style=flat-square)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yann%20MADIBA-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yann-madiba-60b22123b/)
 [![Email](https://img.shields.io/badge/Email-madibayann%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:madibayann@gmail.com)
 [![Ouvert à](https://img.shields.io/badge/Ouvert%20à-Missions%20internationales%20%26%20à%20distance-2E7D32?style=flat-square)](#)
 
@@ -97,8 +98,7 @@ Conservation de l'environnement · Action humanitaire · Aménagement du territo
 
 Vous cherchez un spécialiste SIG ou télédétection pour un projet en Afrique ou ailleurs ? Je suis ouvert aux **missions internationales, au travail à distance et au conseil**.
 
-📧 **[madibayann@gmail.com](mailto:madibayann@gmail.com)** · 🗺️ **[Cartothèque du CED](https://cedcameroun.org/cartotheque)** · 🌐 **[GÉOSTRATÉGIES](https://www.geostrategies.net)**
-<!-- Ajoutez ici votre lien LinkedIn, par exemple : · 💼 **[LinkedIn](https://www.linkedin.com/in/votre-profil)** -->
+📧 **[madibayann@gmail.com](mailto:madibayann@gmail.com)** · 💼 **[LinkedIn](https://www.linkedin.com/in/yann-madiba-60b22123b/)** · 🗺️ **[Cartothèque du CED](https://cedcameroun.org/cartotheque)** · 🌐 **[GÉOSTRATÉGIES](https://www.geostrategies.net)**
 
 <div align="center">
 
