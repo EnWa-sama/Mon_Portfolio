@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://enwa-sama.github.io/Mon_Portfolio/sitemap.xml
+Sitemap: https://mon-portfolio-qaim.netlify.app/sitemap.xml

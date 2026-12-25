@@ -2,9 +2,9 @@
 
 **Spécialiste SIG et télédétection, Yaoundé, Cameroun** · [English version](README.md)
 
-[![Page d'accueil du portfolio](assets/img/partage-fr.jpg)](https://enwa-sama.github.io/Mon_Portfolio/fr/)
+[![Page d'accueil du portfolio](assets/img/partage-fr.jpg)](https://mon-portfolio-qaim.netlify.app/fr/)
 
-**[Ouvrir le portfolio](https://enwa-sama.github.io/Mon_Portfolio/fr/)** · [CV (PDF)](cv/Yann-Madiba-CV-FR.pdf) · [LinkedIn](https://www.linkedin.com/in/yann-madiba-60b22123b/) · [madibayann@gmail.com](mailto:madibayann@gmail.com)
+**[Ouvrir le portfolio](https://mon-portfolio-qaim.netlify.app/fr/)** · [CV (PDF)](cv/Yann-Madiba-CV-FR.pdf) · [LinkedIn](https://www.linkedin.com/in/yann-madiba-60b22123b/) · [madibayann@gmail.com](mailto:madibayann@gmail.com)
 
 Je transforme l'imagerie satellitaire et les données de terrain en cartes qui éclairent les décisions d'institutions publiques, d'ONG et de projets de développement en Afrique centrale. Je suis ouvert aux postes à l'international, au travail à distance et aux missions de conseil.
 

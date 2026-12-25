@@ -2,9 +2,9 @@
 
 **GIS and remote sensing specialist, Yaoundé, Cameroon** · [Version française](README.fr.md)
 
-[![Portfolio home page](assets/img/partage-en.jpg)](https://enwa-sama.github.io/Mon_Portfolio/)
+[![Portfolio home page](assets/img/partage-en.jpg)](https://mon-portfolio-qaim.netlify.app/)
 
-**[Open the portfolio](https://enwa-sama.github.io/Mon_Portfolio/)** · [CV (PDF)](cv/Yann-Madiba-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/yann-madiba-60b22123b/) · [madibayann@gmail.com](mailto:madibayann@gmail.com)
+**[Open the portfolio](https://mon-portfolio-qaim.netlify.app/)** · [CV (PDF)](cv/Yann-Madiba-CV-EN.pdf) · [LinkedIn](https://www.linkedin.com/in/yann-madiba-60b22123b/) · [madibayann@gmail.com](mailto:madibayann@gmail.com)
 
 I turn satellite imagery and field data into maps that public institutions, NGOs and development projects in Central Africa use to make decisions. Open to international positions, remote work and consulting.
 
